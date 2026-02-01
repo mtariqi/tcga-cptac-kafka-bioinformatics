@@ -1,0 +1,16 @@
+# Create pyproject.toml
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tcga-cptac-kafka-bioinformatics"
+version = "0.1.0"
+description = "TCGA/CPTAC Breast Cancer Analysis with Apache Kafka"
+readme = "README.md"
+authors = [{name = "Your Name"}]
+license = {text = "MIT"}
+
+[tool.black]
+line-length = 88
+target-version = ['py39']

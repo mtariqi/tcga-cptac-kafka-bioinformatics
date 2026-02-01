@@ -1,0 +1,53 @@
+# Create .gitignore
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files
+data/raw/
+data/processed/
+*.fastq
+*.fastq.gz
+*.bam
+*.vcf
+
+# Kafka
+kafka-logs/
+zookeeper-data/
+
+# Docker
+docker-data/
+docker-volumes/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
