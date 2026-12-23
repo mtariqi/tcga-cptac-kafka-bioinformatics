@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : tcga-cptac-kafka-bioinformatics
+# File        : tests/test_producers.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Create a simple test
 """Test producers module"""
 import pytest

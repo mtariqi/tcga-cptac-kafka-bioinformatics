@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : tcga-cptac-kafka-bioinformatics
+# File        : scripts/init_topics.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Create initialization script
 #!/usr/bin/env python3
 """Initialize Kafka topics for bioinformatics pipeline"""
