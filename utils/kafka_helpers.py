@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : tcga-cptac-kafka-bioinformatics
+# File        : utils/kafka_helpers.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Kafka helper functions for bioinformatics pipeline"""
 from kafka.admin import KafkaAdminClient, NewTopic
 from kafka.errors import TopicAlreadyExistsError

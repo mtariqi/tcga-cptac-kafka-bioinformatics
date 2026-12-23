@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : tcga-cptac-kafka-bioinformatics
+# File        : consumers/clinical_processor.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 from kafka import KafkaConsumer, KafkaProducer
 import json
 import logging

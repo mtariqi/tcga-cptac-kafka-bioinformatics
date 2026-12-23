@@ -1,4 +1,12 @@
 #!/usr/bin/env python3
+# ==============================================================================
+# Project     : tcga-cptac-kafka-bioinformatics
+# File        : run_pipeline.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 Main execution script for TCGA/CPTAC Breast Cancer Analysis Pipeline
 """
